@@ -12,7 +12,7 @@
 ## Cita
 
 Código:
-[`DESCRIPTION`](https://github.com/vpergim/indicaR/blob/master/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/vpergim/indicaR/blob/v0.0.0.9000/DESCRIPTION)
 
 Pérez V, Aybar C, Pavía J (2026). *indicaR: Consulta y visualización de
 indicadores estadísticos*. R package version 0.0.0.9000,
